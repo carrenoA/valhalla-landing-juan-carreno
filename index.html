@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,7 +10,7 @@
     <p>Valhalla</p>
     <nav>
         <ul>
-            <li><a href="#">Inicio</a></li>
+            <li><a href="#home">Inicio</a></li>
             <li><a href="#about">Nosotros</a></li>
             <li><a href="#services">Servicios</a></li>
             <li><a href="#pricing">Precios</a></li>
@@ -31,7 +31,7 @@
 
         <form action="" method="post">
             <label for="correo2">Correo 2</label>
-            <input id="correo2" type="email" placeholder="Email">
+            <input id="correo2" name="email" type="email" placeholder="Email">
             <button type="submit">Suscribirme</button>
         </form>
     </section>
@@ -104,6 +104,7 @@
 
     <!-- sección preguntas frecuentes + boletín -->
     <section id="faq">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
         <!-- acordeon -->
         <div>
             <details>
@@ -129,7 +130,7 @@
             sobre seguridad y buenas prácticas.</p>
         <form action="" method="post">
             <label for="correo">Correo</label>
-            <input id="correo" type="email" placeholder="Email">
+            <input id="correo" name="email" type="email" placeholder="Email">
             <button type="submit">Suscribirme</button>
         </form>
     </section>
@@ -138,28 +139,30 @@
     <section id="testimonials">
         <h2>Lo que dicen nuestros clientes</h2>
         <article>
-            <cite>Amelia Ortiz</cite>
-            <p>Gerente general</p>
-            <blockquote>
-                <p>"Encontraron en una semana problemas que
-                    llevábamos meses sin ver. El reporte fue clarísimo."</p>
-            </blockquote>
+            <figure>
+                <figcaption>— <strong>Amelia Ortiz</strong>, Gerente general</figcaption>
+                <blockquote>
+                    <p>Encontraron en una semana problemas que llevábamos meses sin ver.</p>
+                </blockquote>
+            </figure>
         </article>
         <article>
-            <cite>Jacobo Restrepo</cite>
-            <p>CTO</p>
-            <blockquote>
-                <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
-                    Ahora auditamos cada trimestre."</p>
-            </blockquote>
+            <figure>
+                <figcaption>— <strong>Jacobo Restrepo</strong>, CTO</figcaption>
+                <blockquote>
+                    <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                        Ahora auditamos cada trimestre.</p>
+                </blockquote>
+            </figure>
         </article>
         <article>
-            <cite>Mariana Quintero</cite>
-            <p>Líder de producto</p>
-            <blockquote>
-                <p>"Por fin un reporte técnico que todo el equipo
-                    entiende. Las prioridades quedaron claras desde el día uno."</p>
-            </blockquote>
+            <figure>
+                <figcaption>— <strong>Mariana Quintero</strong>, Líder de producto</figcaption>
+                <blockquote>
+                    <p>Por fin un reporte técnico que todo el equipo
+                        entiende. Las prioridades quedaron claras desde el día uno.</p>
+                </blockquote>
+            </figure>
         </article>
     </section>
 </main>
