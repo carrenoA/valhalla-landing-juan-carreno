@@ -80,3 +80,8 @@ Decidí dejar estar implementación y no cambiar nada porque el resultado visual
 *Resultado de la IA:* Me generó la estructura completa del README.md en la raiz de mi proyecto, una plantilla vacía que para que yo fuera cambiando el nombre de la persona, clan, cohorte, para subir las imagenes que yo iba a tomar de las pruebas, subir los enlaces propios de mi repo y de la página desplegada en github pages
 
 Decidí dejar la mayoria de la información, solamente eliminé la parte final que me agregó algo sobre cumplimiento de la norma ISO que en ningún momento solicité y tampoco lo pedían en los entregables ni dentro del README.
+
+---
+
+*¿En qué momento la IA te dio algo incorrecto y cómo lo detectaste? *
+Cuando le pedí que me generara la README noté que incluyó algo que no había solicitado, me di cuenta cuando le di a preview al README.md, de resto no me generó nada mal solo que no me gustaba las sugerencias que proponia y yo le decía como quería abordar la situación y aplicabamos mi manera. 
