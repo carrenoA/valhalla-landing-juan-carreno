@@ -5,6 +5,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Valhalla</title>
     <link rel="stylesheet" href="css/styles.css">
+
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script>
+        tailwind.config = {
+            corePlugins: {
+                preflight: false
+            },
+            theme: {
+                screens: {
+                    sm: "913px",
+                    md: "913px",
+                    lg: "913px"
+                },
+                extend: {
+                    colors: {
+                        bg: "#0D121C",
+                        surface: "#1C2333",
+                        footer: "#1E293B",
+                        accent: "#FF7A1A",
+                        text: "#FFFFFF",
+                        muted: "#8A93A6",
+                        "on-accent": "#0D121C",
+                        error: "#FF6B6B"
+                    },
+                    fontFamily: {
+                        sans: ["Inter", "system-ui", "sans-serif"]
+                    },
+                    borderRadius: {
+                        pill: "999px",
+                        card: "24px"
+                    },
+                    maxWidth: {
+                        content: "1200px"
+                    }
+                }
+            }
+        };
+    </script>
 </head>
 <body data-build="r1107">
 <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -90,42 +128,43 @@
         </section>
 
         <!-- sección precios -->
-        <section id="pricing" class="pricing" aria-labelledby="pricing-title">
-            <h2 id="pricing-title" class="pricing__title">Precios</h2>
-            <div class="pricing__grid">
-                <article class="pricing__card">
-                    <h3 class="pricing__plan">Básico</h3>
-                    <p class="pricing__price"><strong>40 USD</strong> / repositorio al mes</p>
-                    <ul class="pricing__features">
+        <section id="pricing" class="mx-auto grid w-full max-w-content gap-8 px-5 py-16 sm:px-12" aria-labelledby="pricing-title">
+            <h2 id="pricing-title" class="m-0 text-[clamp(1.75rem,4vw,2.5rem)] font-semibold leading-tight text-text">Precios</h2>
+            <div class="grid gap-6 md:grid-cols-3">
+                <article class="flex flex-col gap-4 rounded-card bg-surface p-6 md:p-8">
+                    <h3 class="m-0 text-2xl font-semibold text-text">Básico</h3>
+                    <p class="m-0 text-muted"><strong class="block text-4xl font-bold text-text lg:text-5xl">40 USD</strong> / repositorio al mes</p>
+                    <ul class="m-0 grid gap-2 pl-5 text-muted">
                         <li>Auditoría inicial de código, vulnerabilidades y deuda técnica</li>
                         <li>Reporte claro con prioridades y pasos concretos de corrección</li>
                         <li>Controles básicos de calidad en cada publicación</li>
                     </ul>
-                    <a class="pricing__cta button button--primary" href="#faq">Elegir Básico</a>
+                    <a class="mt-auto inline-flex items-center justify-center rounded-pill bg-accent px-6 py-3 font-semibold text-on-accent no-underline transition hover:brightness-110 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-accent" href="#faq">Elegir Básico</a>
                 </article>
-                <article class="pricing__card pricing__card--featured">
-                    <h3 class="pricing__plan">Pro</h3>
-                    <p class="pricing__price"><strong>70 USD</strong> / repositorio al mes</p>
-                    <ul class="pricing__features">
+
+                <article class="flex flex-col gap-4 rounded-card bg-accent p-6 text-on-accent md:p-8">
+                    <h3 class="m-0 text-2xl font-semibold text-on-accent">Pro</h3>
+                    <p class="m-0 text-on-accent"><strong class="block text-4xl font-bold text-on-accent lg:text-5xl">70 USD</strong> / repositorio al mes</p>
+                    <ul class="m-0 grid gap-2 pl-5 text-on-accent">
                         <li>Todo lo del plan Básico más revisiones humanas periódicas</li>
                         <li>Reportes de analítica y rendimiento fáciles de entender</li>
                         <li>Acompañamiento con auditor asignado para revisar hallazgos</li>
                     </ul>
-                    <a class="pricing__cta button button--primary" href="#faq">Elegir Pro</a>
+                    <a class="mt-auto inline-flex items-center justify-center rounded-pill bg-on-accent px-6 py-3 font-semibold text-text no-underline transition hover:brightness-110 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-on-accent" href="#faq">Elegir Pro</a>
                 </article>
-                <article class="pricing__card">
-                    <h3 class="pricing__plan">Empresa</h3>
-                    <p class="pricing__price"><strong>110 USD</strong> / repositorio al mes</p>
-                    <ul class="pricing__features">
+
+                <article class="flex flex-col gap-4 rounded-card bg-surface p-6 md:p-8">
+                    <h3 class="m-0 text-2xl font-semibold text-text">Empresa</h3>
+                    <p class="m-0 text-muted"><strong class="block text-4xl font-bold text-text lg:text-5xl">110 USD</strong> / repositorio al mes</p>
+                    <ul class="m-0 grid gap-2 pl-5 text-muted">
                         <li>Todo lo del plan Pro con auditorías continuas y cobertura multi-equipo</li>
                         <li>Controles avanzados de calidad y prevención de riesgos antes de producir</li>
                         <li>Sesiones de acompañamiento prioritario con auditor senior asignado</li>
                     </ul>
-                    <a class="pricing__cta button button--primary" href="#faq">Elegir Empresa</a>
+                    <a class="mt-auto inline-flex items-center justify-center rounded-pill bg-accent px-6 py-3 font-semibold text-on-accent no-underline transition hover:brightness-110 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-accent" href="#faq">Elegir Empresa</a>
                 </article>
             </div>
         </section>
-
         <!-- sección preguntas frecuentes -->
         <section id="faq" class="faq" aria-labelledby="faq-title">
             <h2 id="faq-title" class="faq__title">Preguntas frecuentes</h2>
