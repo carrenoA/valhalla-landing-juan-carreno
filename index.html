@@ -1,10 +1,179 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Valhalla</title>
 </head>
 <body>
+<header>
+    <p>Valhalla</p>
+    <nav>
+        <ul>
+            <li><a href="#home">Inicio</a></li>
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#services">Servicios</a></li>
+            <li><a href="#pricing">Precios</a></li>
+            <li><a href="#faq">Preguntas</a></li>
+            <li><a href="#testimonials">Testimonios</a></li>
 
+        </ul>
+    </nav>
+</header>
+<main>
+
+    <!-- sección hero-->
+    <section id="home">
+        <h1>Soluciones inteligentes para hacer crecer, tu negocio en
+            línea</h1>
+        <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+            ayudamos a lanzar software confiable.</p>
+
+        <form action="" method="post">
+            <label for="correo2">Correo 2</label>
+            <input id="correo2" name="email" type="email" placeholder="Email">
+            <button type="submit">Suscribirme</button>
+        </form>
+    </section>
+
+    <!-- sección nosotros -->
+    <section id="about">
+        <h2>El mejor lugar para auditar tu software</h2>
+        <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+            vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+            concretos para corregir.</p>
+        <a href="#services">Conoce más</a>
+        <img src="assets/img/persona_programando.png" alt="imagen_persona_programando">
+    </section>
+
+    <!-- sección cómo funciona -->
+    <section id="services">
+        <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+        <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+            mientras crecen.</p>
+        <dl>
+            <dt>Publicación</dt>
+            <dd>Planea, revisa y publica cada versión con controles de calidad
+                automáticos.
+            </dd>
+            <dt>Analítica</dt>
+            <dd>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</dd>
+            <dt>Acompañamiento</dt>
+            <dd>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                hallazgo.
+            </dd>
+        </dl>
+    </section>
+
+    <!-- sección precios -->
+    <section id="pricing">
+        <h2>Precios</h2>
+        <div>
+            <article>
+                <h3>Básico</h3>
+                <p><strong>40 USD</strong> / repositorio al mes</p>
+                <ul>
+                    <li>Auditoría inicial de código, vulnerabilidades y deuda técnica</li>
+                    <li>Reporte claro con prioridades y pasos concretos de corrección</li>
+                    <li>Controles básicos de calidad en cada publicación</li>
+                </ul>
+                <a href="#faq">Elegir Básico</a>
+            </article>
+            <article>
+                <h3>Pro</h3>
+                <p><strong>70 USD</strong> / repositorio al mes</p>
+                <ul>
+                    <li>Todo lo del plan Básico más revisiones humanas periódicas</li>
+                    <li>Reportes de analítica y rendimiento fáciles de entender</li>
+                    <li>Acompañamiento con auditor asignado para revisar hallazgos</li>
+                </ul>
+                <a href="#faq">Elegir Pro</a>
+            </article>
+            <article>
+                <h3>Empresa</h3>
+                <p><strong>110 USD</strong> / repositorio al mes</p>
+                <ul>
+                    <li>Todo lo del plan Pro con auditorías continuas y cobertura multi-equipo</li>
+                    <li>Controles avanzados de calidad y prevención de riesgos antes de producir</li>
+                    <li>Sesiones de acompañamiento prioritario con auditor senior asignado</li>
+                </ul>
+                <a href="#faq">Elegir Empresa</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- sección preguntas frecuentes + boletín -->
+    <section id="faq">
+        <h2 id="faq-title">Preguntas frecuentes</h2>
+        <!-- acordeon -->
+        <div>
+            <details>
+                <summary>¿Cómo me registro en el servicio?</summary>
+                <p>Déjanos tu correo y un asesor te contactará en
+                    menos de 24 horas.</p>
+            </details>
+
+            <details>
+                <summary>¿Qué debo preparar antes de empezar?</summary>
+                <p>Acceso de lectura a tu repositorio y una breve
+                    descripción de tu producto.</p>
+            </details>
+            <details>
+                <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                <p>No. Nuestro reporte está pensado
+                    para que cualquier persona del negocio entienda las prioridades.</p>
+            </details>
+        </div>
+
+        <h2>¿Cómo podemos ayudarte?</h2>
+        <p>Suscríbete a nuestro boletín y recibe novedades
+            sobre seguridad y buenas prácticas.</p>
+        <form action="" method="post">
+            <label for="correo">Correo</label>
+            <input id="correo" name="email" type="email" placeholder="Email">
+            <button type="submit">Suscribirme</button>
+        </form>
+    </section>
+
+    <!-- sección testimonios -->
+    <section id="testimonials">
+        <h2>Lo que dicen nuestros clientes</h2>
+        <article>
+            <figure>
+                <figcaption>— <strong>Amelia Ortiz</strong>, Gerente general</figcaption>
+                <blockquote>
+                    <p>Encontraron en una semana problemas que llevábamos meses sin ver.</p>
+                </blockquote>
+            </figure>
+        </article>
+        <article>
+            <figure>
+                <figcaption>— <strong>Jacobo Restrepo</strong>, CTO</figcaption>
+                <blockquote>
+                    <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                        Ahora auditamos cada trimestre.</p>
+                </blockquote>
+            </figure>
+        </article>
+        <article>
+            <figure>
+                <figcaption>— <strong>Mariana Quintero</strong>, Líder de producto</figcaption>
+                <blockquote>
+                    <p>Por fin un reporte técnico que todo el equipo
+                        entiende. Las prioridades quedaron claras desde el día uno.</p>
+                </blockquote>
+            </figure>
+        </article>
+    </section>
+</main>
+<footer>
+    <small>© 2026 Valhalla. Todos los derechos reservados.</small>
+    <ul>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#services">Servicios</a></li>
+        <li><a href="#testimonials">Testimonios</a></li>
+        <li><a href="#home">Volver arriba</a></li>
+    </ul>
+</footer>
 </body>
 </html>
